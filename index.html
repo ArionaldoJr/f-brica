@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/global.css" />
+    <title>Contact form</title>
+     <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1 id="title">Contact us</h1>
+      <form>
+        <div>
+          <label for="First-name" class="label">First-name</label>
+          <input class="input" type="text" name="First-name" id="First-name">
+          <label for="Last-Name"class="label">Last-Name</label>
+          <input class="input" type="text" name="Last-Name" id="Last-name">
+        </div>
+        <label for="email" class="label">E-mail</label>
+        <input class="input" type="email" name="email" id="email">
+        <label class="message"> message</label>
+        <textarea
+        name="message"
+        id="message"
+        placeholder="type you text"
+        >
+      </textarea>
+      <div>
+        <input type="checkbox"id="tern">
+      </div>
+      </form>
+    </main>
+  </body>
+</html>
